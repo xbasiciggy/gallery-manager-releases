@@ -3,19 +3,16 @@
   <channel>
     <title>Gallery Manager</title>
     <item>
-      <title>Version 1.3.98</title>
-      <pubDate>Tue, 17 Nov 2026 04:20:00 +0000</pubDate>
-      <sparkle:version>178</sparkle:version>
-      <sparkle:shortVersionString>1.3.98</sparkle:shortVersionString>
+      <title>Version 1.3.99</title>
+      <pubDate>Tue, 24 Nov 2026 04:19:38 +0000</pubDate>
+      <sparkle:version>179</sparkle:version>
+      <sparkle:shortVersionString>1.3.99</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">
-- Sidebar cut from 11 items to 5 you use daily (Portfolio, Galleries, Homepage, Publish Site, Settings) plus a collapsible **More** group that opens by itself when you land on a page inside it.
-- New hand-built pixel-art icon set for every section, tinted by the photo-driven accent with a glow on the selected one.
-- Leftover flat greens (selected rows, drop zones, step badges, highlights) now follow the photo accent. Status colours such as Live, Ready and passed stay green.
-- Motion: pages cross-fade when you switch sections, gallery cards spring in one after another, and the accent colour fades between photos instead of snapping.
-- Publishing success now plays a burst of rings and pixel sparks, and an "Open site" button appears on the console.
-- basiciggy.com/tools gets an **Apps** section with cards for One Less Thing and BasicWatch, plus Apps in the quick-nav dock and the Extras menu.</pre>]]></description>
-      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.3.98/GalleryManager-1.3.98.zip" type="application/octet-stream" sparkle:edSignature="y1UrFTYqRvC5weCQ6NVmZUBumyQz+hzH5IYngHXySdk8w6F00iy+y313YDH9KimZEpVOsf7MWiPLTtCbaYphDQ==" length="17047774"/>
+- The Discord invite on Extras had expired. It is replaced with a never-expiring invite (no use limit) that lands new members in #rules.
+- The Join button and the QR code now point at basiciggy.com/discord, which forwards to the current invite, so a printed or shared QR never goes stale. The QR is regenerated on every publish.
+- Publishing now checks the invite with Discord and warns "Discord invite has expired" if it ever stops working.</pre>]]></description>
+      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.3.99/GalleryManager-1.3.99.zip" type="application/octet-stream" sparkle:edSignature="XR2bTIqe7KUzi5x+RVMsFaZ22Q75IYiF7z007MH5Mpbsja6qCMW3hhs0D+T4Esws87IHkYVFTHmkbHuNnkr6Dg==" length="17051850"/>
     </item>
   </channel>
 </rss>
