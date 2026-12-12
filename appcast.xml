@@ -3,16 +3,19 @@
   <channel>
     <title>Gallery Manager</title>
     <item>
-      <title>Version 1.3.99</title>
-      <pubDate>Tue, 24 Nov 2026 04:19:38 +0000</pubDate>
-      <sparkle:version>179</sparkle:version>
-      <sparkle:shortVersionString>1.3.99</sparkle:shortVersionString>
+      <title>Version 1.4.0</title>
+      <pubDate>Sat, 12 Dec 2026 04:28:17 +0000</pubDate>
+      <sparkle:version>180</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">
-- The Discord invite on Extras had expired. It is replaced with a never-expiring invite (no use limit) that lands new members in #rules.
-- The Join button and the QR code now point at basiciggy.com/discord, which forwards to the current invite, so a printed or shared QR never goes stale. The QR is regenerated on every publish.
-- Publishing now checks the invite with Discord and warns "Discord invite has expired" if it ever stops working.</pre>]]></description>
-      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.3.99/GalleryManager-1.3.99.zip" type="application/octet-stream" sparkle:edSignature="XR2bTIqe7KUzi5x+RVMsFaZ22Q75IYiF7z007MH5Mpbsja6qCMW3hhs0D+T4Esws87IHkYVFTHmkbHuNnkr6Dg==" length="17051850"/>
+- New Shop section: sell digital products (Lightroom presets) from basiciggy.com/shop with a Lemon Squeezy checkout.
+- /shop is a products directory with one large photo card per product; each product has its own page (the first is the Zenith Pack, $20, four looks).
+- The product page opens with a giant word filled with your photo, zooms into it, then closes the photo down onto a Before/After slider.
+- The Edit: switch between photos, pick a look from the side cubes, and use the Intensity slider to blend between your real Before and After exports.
+- Set the product, price, looks, try-it photos, hero photo and checkout link in the new Shop screen, then Save shop page and Publish.
+- The Buy button stays "Coming soon" until a checkout link is set.</pre>]]></description>
+      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.0/GalleryManager-1.4.0.zip" type="application/octet-stream" sparkle:edSignature="WhPSEdYng/bd/twl8jJttYn+1txtDYC2qEWbNjpcR/5MnuKRPAW4qnho+VpP+HDd5pe1WwtjA16DJsS2OmbwDA==" length="17144682"/>
     </item>
   </channel>
 </rss>
