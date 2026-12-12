@@ -3,14 +3,14 @@
   <channel>
     <title>Gallery Manager</title>
     <item>
-      <title>Version 1.4.2</title>
-      <pubDate>Sat, 12 Dec 2026 05:30:20 +0000</pubDate>
-      <sparkle:version>182</sparkle:version>
-      <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+      <title>Version 1.4.3</title>
+      <pubDate>Sat, 12 Dec 2026 15:48:26 +0000</pubDate>
+      <sparkle:version>183</sparkle:version>
+      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">
-- Fixed: Publish Site skipped the shop folder, so /shop never reached GitHub or the live site. The shop pages and their photos are now published with everything else.</pre>]]></description>
-      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.2/GalleryManager-1.4.2.zip" type="application/octet-stream" sparkle:edSignature="mDPpvur1z0ZuE+vaBtk5OPAjYuvftmWYoA9uiDMPe+5O5QaF5uJvHXD4SRpsQX7RbeEJ3CAao7VCDCyU/CFpCg==" length="17146606"/>
+- The Zenith product page now opens into The Edit with a slider wipe: a Before/After-style line sweeps across the photo, revealing the edit page and look cubes behind it. "Zenith" stays on screen until the line passes it.</pre>]]></description>
+      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.3/GalleryManager-1.4.3.zip" type="application/octet-stream" sparkle:edSignature="igDZy0MEJFT3T3Oj65TtVMQI6eFHrro3ZLYFgqZxO7n2aVZuAuQO0gdnLI4qFljVrdtprj0hWYhVJv+uYbyCBA==" length="17146652"/>
     </item>
   </channel>
 </rss>
