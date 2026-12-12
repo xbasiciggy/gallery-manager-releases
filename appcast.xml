@@ -3,14 +3,15 @@
   <channel>
     <title>Gallery Manager</title>
     <item>
-      <title>Version 1.4.3</title>
-      <pubDate>Sat, 12 Dec 2026 15:48:26 +0000</pubDate>
-      <sparkle:version>183</sparkle:version>
-      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+      <title>Version 1.4.4</title>
+      <pubDate>Sat, 12 Dec 2026 19:46:17 +0000</pubDate>
+      <sparkle:version>184</sparkle:version>
+      <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">
-- The Zenith product page now opens into The Edit with a slider wipe: a Before/After-style line sweeps across the photo, revealing the edit page and look cubes behind it. "Zenith" stays on screen until the line passes it.</pre>]]></description>
-      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.3/GalleryManager-1.4.3.zip" type="application/octet-stream" sparkle:edSignature="igDZy0MEJFT3T3Oj65TtVMQI6eFHrro3ZLYFgqZxO7n2aVZuAuQO0gdnLI4qFljVrdtprj0hWYhVJv+uYbyCBA==" length="17146652"/>
+- The Zenith product page now keeps the starry photo behind The Edit: it dims and blurs, "Zenith" shrinks into the heading, and the Before/After frame and look cubes rise into the sky. Replaces the slider wipe.
+- Fixed: the Before/After slider on the product page had zero width and did not show.</pre>]]></description>
+      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.4/GalleryManager-1.4.4.zip" type="application/octet-stream" sparkle:edSignature="wnfQfh3D9XrBn9uF/5UY58XKFK88Ps4qUWSchZzPIHnCGuOnZ4yC6btZZq3o1Xd2QTb0FIYXYDRfPtQ1OOGUBg==" length="17146891"/>
     </item>
   </channel>
 </rss>
