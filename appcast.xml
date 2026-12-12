@@ -3,15 +3,16 @@
   <channel>
     <title>Gallery Manager</title>
     <item>
-      <title>Version 1.4.4</title>
-      <pubDate>Sat, 12 Dec 2026 19:46:17 +0000</pubDate>
-      <sparkle:version>184</sparkle:version>
-      <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
+      <title>Version 1.4.5</title>
+      <pubDate>Sat, 12 Dec 2026 20:19:08 +0000</pubDate>
+      <sparkle:version>185</sparkle:version>
+      <sparkle:shortVersionString>1.4.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">
-- The Zenith product page now keeps the starry photo behind The Edit: it dims and blurs, "Zenith" shrinks into the heading, and the Before/After frame and look cubes rise into the sky. Replaces the slider wipe.
-- Fixed: the Before/After slider on the product page had zero width and did not show.</pre>]]></description>
-      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.4/GalleryManager-1.4.4.zip" type="application/octet-stream" sparkle:edSignature="wnfQfh3D9XrBn9uF/5UY58XKFK88Ps4qUWSchZzPIHnCGuOnZ4yC6btZZq3o1Xd2QTb0FIYXYDRfPtQ1OOGUBg==" length="17146891"/>
+- Fixed: the opening "Zenith" word could draw only partly after scrolling down and back up.
+- Phones: the four looks sit in one row, and the sky behind The Edit scrolls natively and fades into white.
+- Removed the "Learn more" link.</pre>]]></description>
+      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.5/GalleryManager-1.4.5.zip" type="application/octet-stream" sparkle:edSignature="DSvSjQwSB5B815cmk/HZY/DFZgoFEwnYtJpbz/WSGzS7HlKQSEnFfe429cE2r5pi4P1fSf8B5HWHmbxFEBe4BA==" length="17146898"/>
     </item>
   </channel>
 </rss>
