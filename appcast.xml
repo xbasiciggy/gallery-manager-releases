@@ -3,16 +3,14 @@
   <channel>
     <title>Gallery Manager</title>
     <item>
-      <title>Version 1.4.1</title>
-      <pubDate>Sat, 12 Dec 2026 04:46:41 +0000</pubDate>
-      <sparkle:version>181</sparkle:version>
-      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <title>Version 1.4.2</title>
+      <pubDate>Sat, 12 Dec 2026 05:30:20 +0000</pubDate>
+      <sparkle:version>182</sparkle:version>
+      <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">
-- The /shop page now shows products as floating 3D floppy discs on a slowly spinning ring. Drag to spin, or use the arrows. Your pack is lit; the other discs are shadowed "???" teasers until you add more products.
-- Each disc is detailed: brushed-metal shutter, stamped text, write-protect slider, and a ruled label with your cover photo and handwritten look names.
-- Click the lit disc, or "View the pack", to open the product page.</pre>]]></description>
-      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.1/GalleryManager-1.4.1.zip" type="application/octet-stream" sparkle:edSignature="UrMujptGCzDLPZq+ZcftdIGOrQOAFhjfjckO75nfFU+ICWTuAoQp7mT19PEYwhVO1Hka9hZMIVNuj2j8JIPtAA==" length="17146665"/>
+- Fixed: Publish Site skipped the shop folder, so /shop never reached GitHub or the live site. The shop pages and their photos are now published with everything else.</pre>]]></description>
+      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.2/GalleryManager-1.4.2.zip" type="application/octet-stream" sparkle:edSignature="mDPpvur1z0ZuE+vaBtk5OPAjYuvftmWYoA9uiDMPe+5O5QaF5uJvHXD4SRpsQX7RbeEJ3CAao7VCDCyU/CFpCg==" length="17146606"/>
     </item>
   </channel>
 </rss>
