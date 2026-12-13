@@ -3,14 +3,14 @@
   <channel>
     <title>Gallery Manager</title>
     <item>
-      <title>Version 1.4.7</title>
-      <pubDate>Sun, 13 Dec 2026 18:51:46 +0000</pubDate>
-      <sparkle:version>187</sparkle:version>
-      <sparkle:shortVersionString>1.4.7</sparkle:shortVersionString>
+      <title>Version 1.4.8</title>
+      <pubDate>Sun, 13 Dec 2026 19:30:10 +0000</pubDate>
+      <sparkle:version>188</sparkle:version>
+      <sparkle:shortVersionString>1.4.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">
-- The shop directory shows each pack as a disc in a white cartridge instead of a floppy. Discs spin until picked (hover, or first tap on a phone), then stop upright so the title reads; a second tap opens the pack. A picked disc cycles through the real Cool, Green, Moody and Warm edits, and the cartridge tilts with the pointer while the reflections slide.</pre>]]></description>
-      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.7/GalleryManager-1.4.7.zip" type="application/octet-stream" sparkle:edSignature="CmZ/W0jREc3MNnF/S4oL6f/42IpwnD1g0Mm1IrFeUp8kowMlvCsGYU5vGJkTpouOOIY8yO6Q3FctIa0KFi00CQ==" length="17151654"/>
+- The shop carousel no longer turns on its own: discs spin in place, and it moves only when you swipe, use the arrows or click a side disc.</pre>]]></description>
+      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.8/GalleryManager-1.4.8.zip" type="application/octet-stream" sparkle:edSignature="CtMrUcS5DHNYQjRyTvCmL6qar9VKn9A4jubWunzboOVxvWDmHJIRisbz/+7Y+ubw23XWiuch2KfOyRSDpIlHAg==" length="17151646"/>
     </item>
   </channel>
 </rss>
