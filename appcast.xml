@@ -3,14 +3,14 @@
   <channel>
     <title>Gallery Manager</title>
     <item>
-      <title>Version 1.4.6</title>
-      <pubDate>Sat, 12 Dec 2026 20:27:25 +0000</pubDate>
-      <sparkle:version>186</sparkle:version>
-      <sparkle:shortVersionString>1.4.6</sparkle:shortVersionString>
+      <title>Version 1.4.7</title>
+      <pubDate>Sun, 13 Dec 2026 18:51:46 +0000</pubDate>
+      <sparkle:version>187</sparkle:version>
+      <sparkle:shortVersionString>1.4.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">
-- Fixed: "Zenith" stuttered while scrolling on the dark background. It now flies to a fixed landing spot, the sky blur is a crossfade instead of being recalculated every frame, and the phone toolbar no longer shifts the animation.</pre>]]></description>
-      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.6/GalleryManager-1.4.6.zip" type="application/octet-stream" sparkle:edSignature="tdsoOu4v0E/8zGbUMMWtpgw93tpmRnLvlG/nF4R7MzidAZogQaen5IBc3nr6aE1qy116zJ61zqNxJc6xOCfFAA==" length="17147171"/>
+- The shop directory shows each pack as a disc in a white cartridge instead of a floppy. Discs spin until picked (hover, or first tap on a phone), then stop upright so the title reads; a second tap opens the pack. A picked disc cycles through the real Cool, Green, Moody and Warm edits, and the cartridge tilts with the pointer while the reflections slide.</pre>]]></description>
+      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.7/GalleryManager-1.4.7.zip" type="application/octet-stream" sparkle:edSignature="CmZ/W0jREc3MNnF/S4oL6f/42IpwnD1g0Mm1IrFeUp8kowMlvCsGYU5vGJkTpouOOIY8yO6Q3FctIa0KFi00CQ==" length="17151654"/>
     </item>
   </channel>
 </rss>
