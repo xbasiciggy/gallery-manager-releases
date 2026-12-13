@@ -3,15 +3,17 @@
   <channel>
     <title>Gallery Manager</title>
     <item>
-      <title>Version 1.4.9</title>
-      <pubDate>Sun, 13 Dec 2026 20:21:50 +0000</pubDate>
-      <sparkle:version>189</sparkle:version>
-      <sparkle:shortVersionString>1.4.9</sparkle:shortVersionString>
+      <title>Version 1.4.10</title>
+      <pubDate>Sun, 13 Dec 2026 20:59:47 +0000</pubDate>
+      <sparkle:version>190</sparkle:version>
+      <sparkle:shortVersionString>1.4.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">
-- The pack page shows a Works with line with Lr and Ps badges under the price, and adds a Good to know section: what you get, compatibility and install steps.
-- The price reads $20 instead of From $20.</pre>]]></description>
-      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.9/GalleryManager-1.4.9.zip" type="application/octet-stream" sparkle:edSignature="+PdcjK7m9ebD885M3OvNG6xd7tA1GGk/hW1AS7UN4KGezRSFiQnB37iKxOAe+eaUij36ximj8q5K/+Pv+bzEAQ==" length="17152578"/>
+- The discs carry a Ps badge next to Lr · Lrc.
+- Shorter fade after The Edit, so there is no long empty gap.
+- The floating buy bar stays on one line on phones.
+- The buy card shows the same cartridge disc as the shop page. It leans toward the pointer, turns upright and plays through the looks; on touch screens, tap it.</pre>]]></description>
+      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.10/GalleryManager-1.4.10.zip" type="application/octet-stream" sparkle:edSignature="TpyrGwoeilA49KzYcwN+mkMgck02NhnQ4Jj6LQE0Js3bu3qTvFqmvjCrNVya1x0jAb27QCUvAPHqu0fJZE8tDg==" length="17153656"/>
     </item>
   </channel>
 </rss>
