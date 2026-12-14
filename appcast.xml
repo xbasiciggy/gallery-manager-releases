@@ -3,17 +3,16 @@
   <channel>
     <title>Gallery Manager</title>
     <item>
-      <title>Version 1.4.10</title>
-      <pubDate>Sun, 13 Dec 2026 20:59:47 +0000</pubDate>
-      <sparkle:version>190</sparkle:version>
-      <sparkle:shortVersionString>1.4.10</sparkle:shortVersionString>
+      <title>Version 1.4.11</title>
+      <pubDate>Mon, 14 Dec 2026 02:31:34 +0000</pubDate>
+      <sparkle:version>191</sparkle:version>
+      <sparkle:shortVersionString>1.4.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">
-- The discs carry a Ps badge next to Lr · Lrc.
-- Shorter fade after The Edit, so there is no long empty gap.
-- The floating buy bar stays on one line on phones.
-- The buy card shows the same cartridge disc as the shop page. It leans toward the pointer, turns upright and plays through the looks; on touch screens, tap it.</pre>]]></description>
-      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.10/GalleryManager-1.4.10.zip" type="application/octet-stream" sparkle:edSignature="TpyrGwoeilA49KzYcwN+mkMgck02NhnQ4Jj6LQE0Js3bu3qTvFqmvjCrNVya1x0jAb27QCUvAPHqu0fJZE8tDg==" length="17153656"/>
+- Sell on your own page: the buy buttons open Stripe's payment form, and paid buyers get the download. Turn it on from the Shop screen.
+- Shop page: the title under the discs follows the one in front, and shows ??? for packs not out yet.
+- With Stripe on, the pack page shows the download and refund terms with a support address.</pre>]]></description>
+      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.11/GalleryManager-1.4.11.zip" type="application/octet-stream" sparkle:edSignature="YYsTQle96exEWcCZZJcjdi+d6Pm3KEhsJkbGAwf1pmf/bvDlTEadDe40Ah5fm/1gqxyNq5lmT5OoLIA7tCK/DA==" length="17154247"/>
     </item>
   </channel>
 </rss>
