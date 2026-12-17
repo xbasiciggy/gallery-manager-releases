@@ -3,16 +3,16 @@
   <channel>
     <title>Gallery Manager</title>
     <item>
-      <title>Version 1.4.11</title>
-      <pubDate>Mon, 14 Dec 2026 02:31:34 +0000</pubDate>
-      <sparkle:version>191</sparkle:version>
-      <sparkle:shortVersionString>1.4.11</sparkle:shortVersionString>
+      <title>Version 1.4.12</title>
+      <pubDate>Thu, 17 Dec 2026 23:18:32 +0000</pubDate>
+      <sparkle:version>192</sparkle:version>
+      <sparkle:shortVersionString>1.4.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<pre style="font-family:-apple-system;white-space:pre-wrap">
-- Sell on your own page: the buy buttons open Stripe's payment form, and paid buyers get the download. Turn it on from the Shop screen.
-- Shop page: the title under the discs follows the one in front, and shows ??? for packs not out yet.
-- With Stripe on, the pack page shows the download and refund terms with a support address.</pre>]]></description>
-      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.11/GalleryManager-1.4.11.zip" type="application/octet-stream" sparkle:edSignature="YYsTQle96exEWcCZZJcjdi+d6Pm3KEhsJkbGAwf1pmf/bvDlTEadDe40Ah5fm/1gqxyNq5lmT5OoLIA7tCK/DA==" length="17154247"/>
+- Pack page: a horizontal slider of photos with the preset on, under The Edit. It uses your sample photos, or the before/after photos with each look if there are none.
+- Shop screen: sample photos show as numbered thumbnails; drag to reorder.
+- Fixed: adding several shop photos at once could overwrite one with another.</pre>]]></description>
+      <enclosure url="https://github.com/xbasiciggy/gallery-manager-releases/releases/download/v1.4.12/GalleryManager-1.4.12.zip" type="application/octet-stream" sparkle:edSignature="WOcekrxry75TgThf7TKFT/2DW61YwY3jkp9XY6LEjbgHzWUm7AURToaB+8AH/ExKw9+L58tXQbq+3lLc5aI/Cg==" length="17180369"/>
     </item>
   </channel>
 </rss>
